@@ -1,6 +1,6 @@
 cask "beaming" do
-  version "0.4.0,9"
-  sha256 "bfa4439f02fc2e55e4aaf6ff6388ff72b336338c2fba36f422fca76d8054e8c8"
+  version "0.5.0,10"
+  sha256 "5c269fffdfda63ef069ecc2a7fb005cc9c266f55c99c82fc84ea0c62c15c7f42"
 
   url "https://github.com/dungngminh/beaming_release/releases/download/v#{version.csv.first}%2B#{version.csv.second}/Beaming-#{version.csv.first}%2B#{version.csv.second}.dmg"
   name "Beaming"
@@ -27,3 +27,4 @@ cask "beaming" do
     "~/Library/Preferences/me.komkatstudio.beaming.plist",
   ]
 end
+
